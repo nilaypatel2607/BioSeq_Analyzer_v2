@@ -4,12 +4,10 @@
 # 🧬 BioSeq Analyzer v2.0
 
 ### Advanced DNA Sequence Analysis & Bioinformatics Toolkit
-
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Version](https://img.shields.io/badge/Release-v2.0-orange?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)
-
+![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
 *A Python-based bioinformatics application designed to simplify DNA sequence analysis through interactive tools, computational techniques, and scientific visualization.*
 
 </div>
