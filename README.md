@@ -107,7 +107,7 @@ With an intuitive interface and practical analytical capabilities, BioSeq Analyz
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/nilaypatel2607/BioSeq_Analyzer_v2.git
 cd bioseq-analyzer-v2
 ```
 
