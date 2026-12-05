@@ -218,7 +218,7 @@ If you find this project interesting, consider giving the repository a ⭐ on Gi
 <div align="center">
 
 ### 🧬 Bridging Biology and Technology
-
+License: All Rights Reserved. Unauthorized use, copying, or distribution is prohibited.
 **BioSeq Analyzer v2.0**
 
 *Turning DNA Sequences into Biological Insights.*
